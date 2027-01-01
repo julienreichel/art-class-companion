@@ -27,6 +27,16 @@ Intended flow, as described by the developer:
 
 **Terminer le cours** is the only way out of a lesson. There is no back arrow on the lesson screens.
 
+## Three screens during a lesson
+
+| Screen | Shows | Reached by |
+|---|---|---|
+| **Productions** | Every work of the lesson | Bottom tab |
+| **Élèves** | The class list | Bottom tab |
+| One student | That student's works and notes, and a photo button | Tapping a name, on a work or in the list |
+
+On the one-student screen neither tab is highlighted, so both read as somewhere to go.
+
 ## Did I get everyone?
 
 During a lesson, two tabs: **Productions** and **Élèves**, the second showing how many students have a picture (for example 5/28).
