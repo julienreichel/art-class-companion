@@ -12,7 +12,7 @@ Two separate modes, chosen on the entry screen, then a class.
 | Mode | For | Screens |
 |---|---|---|
 | **En classe** | Now: capture and quick notes, today only | Lesson works, lesson students, one student today, capture steps 1 and 2 |
-| **Après le cours** | Looking back, on the train or at home | Lessons by trimester, one past lesson, students, one student |
+| **Après le cours** | Looking back, on the train or at home | Class page (by lesson or by student), one past lesson, one student |
 
 Nothing about past lessons or trimesters appears in class.
 
@@ -51,8 +51,14 @@ Target: 15 seconds or less, 20 at most.
 
 ## After class
 
-- **Cours:** past lessons by trimester. A lesson shows its note and works; names and notes can be added.
-- **Élèves:** one student's works for a trimester, grouped by lesson, with a note for the trimester.
+One path, going down and back up with the arrow. No tabs at the bottom.
+
+1. Pick a class.
+2. The class page has one switch at the top: **Par cours** or **Par élève**. Both list, then open a detail page.
+3. A lesson page shows its note and works; names and notes can be added.
+4. A student page shows every trimester, newest first, each with its note and works grouped by lesson, so trimesters are compared by scrolling.
+
+The switch is not on detail pages.
 
 ## Dictation
 
