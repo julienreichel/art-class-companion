@@ -11,7 +11,7 @@ Two separate modes, chosen on the entry screen, then a class.
 
 | Mode | For | Screens |
 |---|---|---|
-| **En classe** | Now: capture and quick notes, today only | Lesson, capture step 1, capture step 2 |
+| **En classe** | Now: capture and quick notes, today only | Lesson works, lesson students, one student today, capture steps 1 and 2 |
 | **Après le cours** | Looking back, on the train or at home | Lessons by trimester, one past lesson, students, one student |
 
 Nothing about past lessons or trimesters appears in class.
@@ -25,7 +25,16 @@ Intended flow, as described by the developer:
 3. She ends the lesson, then starts the next one.
 4. Later, outside class, she moves freely between classes and lessons.
 
-Gap in the mock-up: the back arrow on the lesson screen also leaves the lesson, without ending it.
+**Terminer le cours** is the only way out of a lesson. There is no back arrow on the lesson screens.
+
+## Did I get everyone?
+
+During a lesson, two tabs: **Productions** and **Élèves**, the second showing how many students have a picture (for example 5/28).
+
+- The students tab lists first those with no picture yet, then those with one.
+- Tapping a student with none starts a capture with that name already selected.
+- Tapping a student with pictures shows only theirs for this lesson, and offers to take another.
+- Works without a name are flagged, since they may belong to students listed as missing.
 
 ## Capture
 

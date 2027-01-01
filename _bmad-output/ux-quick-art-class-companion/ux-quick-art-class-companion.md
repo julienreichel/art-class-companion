@@ -37,4 +37,5 @@ Warm off-white, one terracotta accent, large touch targets, light and dark. [ASS
 | Is tapping first names quicker than a seating plan or QR codes in a real lesson? | Teacher |
 | Can several photos be taken in a row and named afterwards, or must each be named at once? | Teacher |
 | How does she tell apart students with the same first name? | Teacher |
+| How should absent students be handled, so they do not count as missing? | Teacher |
 | Should student sheets be photographed too, and where would that sit? | Teacher |
