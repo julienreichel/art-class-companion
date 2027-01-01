@@ -79,6 +79,12 @@ Example group lesson: four students make one drawing with no other instruction, 
 - Anything shown or sent to students or parents.
 - Team dynamics analysis and research support. Group membership is still recorded.
 - Several teachers, though the design should not block them.
+- Any student access to the app. Students are believed not to be allowed phones in class.
+
+**Being considered**
+
+- Photographing students' paper forms, such as self-evaluations, and attaching them to the student.
+- Reading text from photos (OCR): the name written on a work, and the content of forms. Matching a name against the class list, rather than reading it freely, should make this more reliable. Reading on the phone would avoid sending names to an outside service. Handwriting accuracy is untested.
 
 **Privacy**
 
@@ -98,7 +104,7 @@ A tool that works for many art teachers, each with many classes and students.
 | Question | Who answers | Revisit |
 |---|---|---|
 | What do the school and French data protection law (RGPD) require before minors' names and work are stored? Names linked to work are personal data even without faces. | Developer and teacher | Before any real student data is entered |
-| Could the app read or suggest the name written on a work? | Architecture | When capture is designed |
-| What are the "I can…" self-evaluation sheets used for, and should they be photographed with the work? | Teacher | First feedback on a mock-up |
+| How well can names and forms be read from photos, and can it be done on the phone? | Architecture | When capture is designed |
+| Does she use the "I can…" self-evaluation sheets (seen in a sample photo) for grading, and does she keep them? | Teacher | First feedback on a mock-up |
 | Do classroom shots show recognisable students? If so, image rights and parental consent apply. | Teacher | Before any real student data is entered |
 | Would app data be used in research? That is a separate purpose, needing its own authorisation or anonymisation. | Teacher | Before any such use |
