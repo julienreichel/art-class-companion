@@ -37,6 +37,10 @@ Intended flow, as described by the developer:
 
 On the one-student screen neither tab is highlighted, so both read as somewhere to go.
 
+## Looking at a picture
+
+Tapping a picture on any work, in class or after, shows it full screen. A close button returns to the same place.
+
 ## Did I get everyone?
 
 During a lesson, two tabs: **Productions** and **Élèves**, the second showing how many students have a picture (for example 5/28).
