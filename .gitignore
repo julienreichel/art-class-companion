@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+# AWS Amplify
+.amplify/
+amplify_outputs*.json
+# Test output
+coverage/
+playwright-report/
+test-results/
+# Personal BMAD / agent settings
+_bmad/custom/*.user.toml
+.claude/settings.local.json
