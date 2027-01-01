@@ -54,9 +54,11 @@ Target: 15 seconds or less, 20 at most.
 - **Cours:** past lessons by trimester. A lesson shows its note and works; names and notes can be added.
 - **Élèves:** one student's works for a trimester, grouped by lesson, with a note for the trimester.
 
-## Voice notes
+## Dictation
 
-Every note (lesson, work, student) can also be spoken. The mock-up only simulates recording. Open: a recording made in class can capture students' voices, which the school may not allow; dictating text with the phone's keyboard is the alternative.
+Every note (lesson, work, student) can be typed or dictated. She taps **Dicter**, speaks, and taps **Terminer la dictée**; the words are added to the note as text she can correct. No audio is kept. The mock-up inserts a fixed sentence.
+
+For architecture: where transcription runs (on the phone or an outside service), how well it does in French in a noisy classroom, and what happens to students' voices or names it picks up.
 
 ## States
 
