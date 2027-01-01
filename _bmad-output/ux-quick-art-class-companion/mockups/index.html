@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Art Class Companion – maquette</title>
+<style>
+:root{--bg:#faf7f2;--card:#fff;--ink:#22201d;--mute:#6b655d;--accent:#b4452c;--on:#fff;--line:#e5ded3}
+@media(prefers-color-scheme:dark){:root{--bg:#1b1917;--card:#262320;--ink:#f1ede7;--mute:#b3aca2;--accent:#ee8a6d;--on:#1b1917;--line:#3a352f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,sans-serif}
+#app{max-width:480px;margin:auto;padding:0 14px 110px}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0}h1{font-size:1.25rem;margin:0}
+button,select,textarea{font:inherit;color:inherit}button{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer}
+button.primary{background:var(--accent);color:var(--on);border-color:var(--accent);font-weight:600;width:100%;min-height:56px}
+button[aria-pressed=true]{background:var(--accent);color:var(--on);border-color:var(--accent)}button:disabled{opacity:.45}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.names{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}.names button{padding:6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;margin:10px 0;display:flex;gap:10px}
+.card svg{width:84px;height:84px;flex:none;border-radius:8px}.grow{flex:1;min-width:0}small{color:var(--mute)}
+textarea{width:100%;min-height:60px;margin-top:6px;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.big svg{width:100%;height:auto;border-radius:14px}.thumb svg{width:96px;height:96px;border-radius:10px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}.bar>div{max-width:452px;margin:auto;display:flex;gap:8px}
+.toast{position:fixed;left:14px;right:14px;bottom:90px;max-width:452px;margin:auto;background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 14px}
+.warn{color:var(--accent);font-weight:600}
+</style></head><body><div id="app"></div>
+<script>
+const T={fr:{cls:"Classe",take:"📷 Photographier",lesson:"Cours du jour",students:"Élèves",home:"Accueil",shoot:"Prendre la photo",work:"Production",sheet:"Fiche élève (à l'étude)",who:"Qui a fait ça ?",hint:"Toucher un ou plusieurs prénoms",save:"Enregistrer",later:"Nommer plus tard",group:"Groupe",nobody:"Sans nom",name:"Nommer",note:"Ajouter une note…",lnote:"Note sur le cours",snote:"Note sur l'élève",saved:"Enregistré en",empty:"Rien pour l'instant.",works:"production(s)",tri:"Trimestre",demo:"Maquette : prénoms inventés, rien n'est conservé.",cancel:"Annuler"},
+en:{cls:"Class",take:"📷 Take a photo",lesson:"Today's lesson",students:"Students",home:"Home",shoot:"Take the picture",work:"Work",sheet:"Student sheet (being considered)",who:"Who made this?",hint:"Tap one or several first names",save:"Save",later:"Name it later",group:"Group",nobody:"No name",name:"Add names",note:"Add a note…",lnote:"Lesson note",snote:"Student note",saved:"Saved in",empty:"Nothing yet.",works:"work(s)",tri:"Term",demo:"Mock-up: made-up names, nothing is kept.",cancel:"Cancel"}};
+const ROSTER={"3e A":"Alix,Bao,Camil,Dara,Eli,Farah,Gaby,Hugo B.,Inès,Jules,Kenza,Léo,Maé,Nino,Oscar,Pia,Quentin,Rania,Sacha,Tess,Ugo,Vera,Wassim,Yaël,Zoé,Noa,Lila,Milo".split(","),"5e B":"Ava,Basile,Chloé,Diego,Emma,Félix,Gina,Ilan,Jade,Kim,Lou,Marin,Nora,Otto,Paul,Romy,Sami,Téa,Victor,Yanis,Zélie,Lina,Adam,Rose".split(",")};
+let lang="fr",cls="3e A",view="home",tri=1,who=null,sel=new Set(),edit=null,kind="work",t0=0,seed=1,toast="";
+const notes={};
+const works=[{id:1,cls:"3e A",who:["Inès"],tri:1,date:"2026-10-06",note:"",kind:"work",seed:3},{id:2,cls:"3e A",who:["Inès","Jules","Léo","Zoé"],tri:1,date:"2026-11-17",note:"",kind:"work",seed:8},{id:3,cls:"3e A",who:["Inès"],tri:2,date:"2027-01-01",note:"",kind:"work",seed:12}];
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function art(n,k){let r=n*97+13,h="";const R=m=>(r=(r*48271)%2147483647)%m,c=["#c0392b","#e9b824","#2e6da4","#2f8f5b","#e67e22","#7d5ba6"];
+ if(k==="sheet"){for(let i=0;i<8;i++)h+=`<rect x="14" y="${16+i*10}" width="${40+R(30)}" height="3" fill="#999"/>`}else for(let i=0;i<28;i++)h+=`<ellipse cx="${8+R(84)}" cy="${8+R(84)}" rx="${2+R(9)}" ry="${2+R(6)}" fill="${c[R(6)]}" opacity=".7" transform="rotate(${R(40)-20} 50 50)"/>`;
+ return `<svg viewBox="0 0 100 100" role="img" aria-label="artwork"><rect width="100" height="100" fill="#fdfcf8"/>${h}</svg>`}
+const btn=(a,label,extra="")=>`<button data-a="${a}" ${extra}>${label}</button>`;
+const noteBox=(key,val,ph)=>`<textarea data-n="${key}" placeholder="${ph}" aria-label="${ph}">${esc(val||"")}</textarea>`;
+function card(w){const t=T[lang];return `<div class="card">${art(w.seed,w.kind)}<div class="grow"><b>${w.who.length?w.who.join(", "):`<span class="warn">${t.nobody}</span>`}</b><br><small>${new Date(w.date).toLocaleDateString(lang)}${w.who.length>1?" · "+t.group:""}</small>${w.who.length?"":"<br>"+btn("rename:"+w.id,t.name)}${noteBox("w"+w.id,w.note,t.note)}</div></div>`}
+function render(){const t=T[lang],mine=works.filter(w=>w.cls===cls);let h="",bar="";
+ const head=title=>`<header><h1>${title}</h1>${btn("lang",lang==="fr"?"EN":"FR")}</header>`;
+ const nav=`${btn("go:home",t.home)}${btn("go:lesson",t.lesson)}${btn("go:students",t.students)}`;
+ if(view==="home"){const un=mine.filter(w=>!w.who.length).length;h=head("Art Class Companion")+`<label>${t.cls} <select data-c>${Object.keys(ROSTER).map(c=>`<option ${c===cls?"selected":""}>${c}</option>`).join("")}</select></label><div class="row">${btn("go:camera",t.take,'class="primary"')}</div>${un?`<p class="warn">${t.nobody} : ${un}</p>`:""}<p><small>${t.demo}</small></p>`;bar=nav}
+ if(view==="camera"){h=head(cls)+`<div class="row">${btn("kind:work",t.work,`aria-pressed="${kind==="work"}"`)}${btn("kind:sheet",t.sheet,`aria-pressed="${kind==="sheet"}"`)}</div><div class="big">${art(seed+20,kind)}</div>`;bar=btn("go:home",t.cancel)+btn("shoot",t.shoot,'class="primary"')}
+ if(view==="who"){const w=edit&&works.find(x=>x.id===edit);h=head(t.who)+`<div class="thumb">${art(w?w.seed:seed+20,w?w.kind:kind)}</div><small>${t.hint}</small><div class="names">${ROSTER[cls].map(n=>btn("sel:"+n,n,`aria-pressed="${sel.has(n)}"`)).join("")}</div>`;bar=btn(w?"go:lesson":"later",w?t.cancel:t.later)+btn("save",t.save+(sel.size>1?` (${t.group} ${sel.size})`:""),`class="primary" ${sel.size?"":"disabled"}`)}
+ if(view==="lesson"){h=head(t.lesson+" · "+cls)+noteBox("l"+cls,notes["l"+cls],t.lnote);const today=mine.filter(w=>w.date==="2027-01-01");h+=today.length?today.map(card).reverse().join(""):`<p>${t.empty}</p>`;bar=nav}
+ if(view==="students"){h=head(t.students+" · "+cls)+`<div class="names">${ROSTER[cls].map(n=>btn("student:"+n,`${n}<br><small>${mine.filter(w=>w.who.includes(n)).length}</small>`)).join("")}</div>`;bar=nav}
+ if(view==="student"){const list=mine.filter(w=>w.tri===tri&&w.who.includes(who));h=head(who+" · "+cls)+`<div class="row">${[1,2,3].map(i=>btn("tri:"+i,t.tri+" "+i,`aria-pressed="${i===tri}"`)).join("")}</div><small>${list.length} ${t.works}</small>${noteBox("s"+cls+who+tri,notes["s"+cls+who+tri],t.snote)}${list.map(card).join("")||`<p>${t.empty}</p>`}`;bar=nav}
+ document.documentElement.lang=lang;document.getElementById("app").innerHTML=h+`<div class="bar"><div>${bar}</div></div>`+(toast?`<div class="toast" role="status">${toast}</div>`:"")}
+let timer;
+function add(names){if(edit){works.find(w=>w.id===edit).who=names;edit=null;view="lesson"}else{works.push({id:works.length+1,cls,who:names,tri:2,date:"2027-01-01",note:"",kind,seed:seed+20});seed++;view="camera";
+ toast=`✓ ${T[lang].saved} ${Math.max(1,Math.round((Date.now()-t0)/1000))} s`;clearTimeout(timer);timer=setTimeout(()=>{toast="";if(view==="camera")render()},2000)}sel=new Set()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const [a,v]=b.dataset.a.split(":");const y=scrollY;
+ if(a==="lang")lang=lang==="fr"?"en":"fr";if(a==="go"){view=v;edit=null;sel=new Set();toast=""}if(a==="kind")kind=v;if(a==="shoot"){t0=Date.now();view="who";toast=""}
+ if(a==="sel")sel.has(v)?sel.delete(v):sel.add(v);if(a==="save")add([...sel]);if(a==="later")add([]);
+ if(a==="rename"){edit=+v;sel=new Set();view="who"}if(a==="student"){who=v;tri=2;view="student"}if(a==="tri")tri=+v;
+ render();scrollTo(0,a==="sel"||a==="tri"?y:0)});
+document.addEventListener("input",e=>{const k=e.target.dataset.n;if(!k)return;if(k[0]==="w")works.find(w=>w.id===+k.slice(1)).note=e.target.value;else notes[k]=e.target.value});
+document.addEventListener("change",e=>{if(e.target.matches("[data-c]")){cls=e.target.value;render()}});
+render();
+</script></body></html>
