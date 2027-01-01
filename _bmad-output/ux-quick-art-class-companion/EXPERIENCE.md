@@ -11,7 +11,7 @@ Two separate modes, chosen on the entry screen, then a class.
 
 | Mode | For | Screens |
 |---|---|---|
-| **En classe** | Now: capture and quick notes, today only | Lesson works, lesson students, one student today, capture steps 1 and 2 |
+| **En classe** | Now: capture and quick notes, today only | Start lesson, lesson works, lesson students, one student today, capture steps 1 and 2 |
 | **Après le cours** | Looking back, on the train or at home | Class page (by lesson or by student), one past lesson, one student |
 
 Nothing about past lessons or trimesters appears in class.
@@ -35,6 +35,16 @@ During a lesson, two tabs: **Productions** and **Élèves**, the second showing 
 - Tapping a student with none starts a capture with that name already selected.
 - Tapping a student with pictures shows only theirs for this lesson, and offers to take another.
 - Works without a name are flagged, since they may belong to students listed as missing.
+
+## Starting a lesson
+
+A lesson exists only once the teacher starts it. Nothing is prepared in advance and the app holds no timetable.
+
+1. **En classe**, then the class.
+2. The date is today's. She may type a title, or add it later.
+3. **Commencer le cours**. After **Terminer le cours**, the same class on the same day offers **Reprendre le cours**, so no duplicate is made.
+
+[ASSUMPTION: a class has at most one lesson a day]
 
 ## Capture
 
@@ -79,4 +89,4 @@ Errors (camera refused, no network) are not designed yet. [ASSUMPTION: capture m
 
 ## Not in the mock-up
 
-Class and student list setup (in the first version, still to design), how a lesson gets its title, a real camera, saving data, reading text from photos.
+Class and student list setup (in the first version, still to design), a real camera, saving data, reading text from photos.
