@@ -32,8 +32,8 @@ Intended flow, as described by the developer:
 During a lesson, two tabs: **Productions** and **Élèves**, the second showing how many students have a picture (for example 5/28).
 
 - The students tab is one list of the whole class in alphabetical order. Each name shows how many pictures it has, or a dash with a dashed border if none.
-- Tapping a student with none starts a capture with that name already selected.
-- Tapping a student with pictures shows only theirs for this lesson, and offers to take another.
+- Tapping any student, with or without pictures, opens the same page: their works and notes for this lesson, and a button to photograph.
+- A capture started there has that name already selected; others can be added for a group.
 - Works without a name are flagged, since they may belong to students listed as missing.
 
 ## Starting a lesson
@@ -52,8 +52,8 @@ Entry: the teacher stands by a student's table with a finished work.
 
 1. On the lesson screen she taps **Photographier une production**.
 2. Step 1 of 2: she releases the shutter.
-3. Step 2 of 2: she taps one first name, or several for a group, then **Enregistrer**.
-4. She is back on the lesson screen, with a brief confirmation and the time naming took.
+3. Step 2 of 2: she taps one first name, or several for a group, and may type or dictate a note. Then **Enregistrer**.
+4. She is back where she started (the lesson's works, or a student's page), with the new work and its note, a brief confirmation and the time taken.
 
 Failure branch: no time. With no name selected, the button reads **Enregistrer sans nom**. The work is counted as to be named, in class and afterwards, until she adds names.
 
@@ -72,7 +72,7 @@ The switch is not on detail pages.
 
 ## Dictation
 
-Every note (lesson, work, student) can be typed or dictated. She taps **Dicter**, speaks, and taps **Terminer la dictée**; the words are added to the note as text she can correct. No audio is kept. The mock-up inserts a fixed sentence.
+Every note (lesson, work, student) can be typed or dictated. She taps the small microphone beside the note, speaks, and taps it again; the words are added to the note as text she can correct. No audio is kept. The mock-up inserts a fixed sentence.
 
 For architecture: where transcription runs (on the phone or an outside service), how well it does in French in a noisy classroom, and what happens to students' voices or names it picks up.
 
