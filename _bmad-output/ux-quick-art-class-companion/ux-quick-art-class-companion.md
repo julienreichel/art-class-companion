@@ -16,7 +16,7 @@ sources:
 
 ## Goal and surfaces
 
-A first idea to show the teacher, from the [product brief](../brief-art-class-companion.md). Phone only, used one-handed in class. The [clickable mock-up](mockups/index.html) has three things to try: capture, notes after the lesson, and a student's page by trimester. Details are in [EXPERIENCE.md](EXPERIENCE.md), which wins if the two disagree.
+A first idea to show the teacher, from the [product brief](../brief-art-class-companion.md). Phone only, used one-handed in class. The [clickable mock-up](mockups/index.html) has two modes: in class (capture and notes) and after class (past lessons and students). Details are in [EXPERIENCE.md](EXPERIENCE.md), which wins if the two disagree.
 
 ## Key flow
 
