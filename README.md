@@ -9,6 +9,9 @@ It is also an experiment in state-of-the-art AI-assisted development, using the
 
 Bootstrap. No application code yet: the product is being designed first.
 
+A clickable mock-up, with made-up names, is at
+<https://julienreichel.github.io/art-class-companion/>.
+
 ## Intended stack
 
 To be confirmed during BMAD architecture work.
