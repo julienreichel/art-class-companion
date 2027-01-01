@@ -31,7 +31,7 @@ Intended flow, as described by the developer:
 
 During a lesson, two tabs: **Productions** and **Élèves**, the second showing how many students have a picture (for example 5/28).
 
-- The students tab lists first those with no picture yet, then those with one.
+- The students tab is one list of the whole class in alphabetical order. Each name shows how many pictures it has, or a dash with a dashed border if none.
 - Tapping a student with none starts a capture with that name already selected.
 - Tapping a student with pictures shows only theirs for this lesson, and offers to take another.
 - Works without a name are flagged, since they may belong to students listed as missing.
@@ -53,6 +53,10 @@ Target: 15 seconds or less, 20 at most.
 
 - **Cours:** past lessons by trimester. A lesson shows its note and works; names and notes can be added.
 - **Élèves:** one student's works for a trimester, grouped by lesson, with a note for the trimester.
+
+## Voice notes
+
+Every note (lesson, work, student) can also be spoken. The mock-up only simulates recording. Open: a recording made in class can capture students' voices, which the school may not allow; dictating text with the phone's keyboard is the alternative.
 
 ## States
 

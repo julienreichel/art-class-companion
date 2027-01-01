@@ -83,6 +83,7 @@ Example group lesson: four students make one drawing with no other instruction, 
 
 **Being considered**
 
+- Voice notes as an alternative to typing. Recording in class can capture students' voices, which needs checking first.
 - Photographing students' paper forms, such as self-evaluations, and attaching them to the student.
 - Reading text from photos (OCR): the name written on a work, and the content of forms. Matching a name against the class list, rather than reading it freely, should make this more reliable. Reading on the phone would avoid sending names to an outside service. Handwriting accuracy is untested.
 
