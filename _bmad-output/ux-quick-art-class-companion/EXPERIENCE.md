@@ -5,18 +5,22 @@ updated: "2027-01-01"
 
 # Experience: first screens
 
+## Navigation
+
+Two tabs: **Cours du jour** (the starting screen) and **Élèves**. Capture is a short detour from the lesson screen, with no tabs and a visible cancel.
+
 ## Capture
 
 Entry: the teacher stands by a student's table with a finished work.
 
-1. Home shows the current class; she taps **Photographier**.
-2. She takes the picture.
-3. She taps one first name, or several for a group.
-4. She taps **Enregistrer**. The camera is ready for the next work and shows how long naming took.
+1. On the lesson screen she taps **Photographier une production**.
+2. Step 1 of 2: she releases the shutter.
+3. Step 2 of 2: she taps one first name, or several for a group, then **Enregistrer**.
+4. She is back on the lesson screen. The work is at the top of the list, with a brief confirmation and the time naming took.
 
-Failure branch: no time. **Nommer plus tard** saves the photo without a name. Home and the lesson screen show it until it is named.
+Failure branch: no time. With no name selected, the button reads **Enregistrer sans nom**. The work is marked and counted as to be named until she adds names.
 
-Target: 15 seconds or less, 20 at most.
+Target: 15 seconds or less, 20 at most. Returning to the lesson screen costs one tap per work compared with staying on the camera; check this with the teacher.
 
 ## After the lesson
 
@@ -30,9 +34,9 @@ Students, then a name: works and notes for one trimester, with a switch to compa
 
 | State | Behaviour |
 |---|---|
-| Nothing yet | "Rien pour l'instant." |
-| No name selected | Save is disabled |
-| Work without a name | Marked "Sans nom", counted on Home |
+| Nothing yet | "Aucune production pour l'instant." |
+| No name selected | The button saves without a name; when adding names later it is disabled |
+| Work without a name | Marked "Sans nom", counted on the lesson screen |
 | Saved | Brief confirmation with the time taken |
 
 Errors (camera refused, no network) are not designed yet. [ASSUMPTION: capture must work without a network]
