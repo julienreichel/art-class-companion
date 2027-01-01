@@ -16,6 +16,17 @@ Two separate modes, chosen on the entry screen, then a class.
 
 Nothing about past lessons or trimesters appears in class.
 
+## The lesson as the unit of work
+
+Intended flow, as described by the developer:
+
+1. The teacher starts a lesson for a class.
+2. Everything she does then belongs to that lesson and class.
+3. She ends the lesson, then starts the next one.
+4. Later, outside class, she moves freely between classes and lessons.
+
+Gap in the mock-up: the back arrow on the lesson screen also leaves the lesson, without ending it.
+
 ## Capture
 
 Entry: the teacher stands by a student's table with a finished work.
